@@ -1,1 +1,5 @@
+<<<<<<< HEAD
+hallo
+=======
 1. aufgabe fertig stellen, 2. statistik lernen
+>>>>>>> e6b8c704126f7dfcf1003b03ac2f9aa8428d5e68
